@@ -10,7 +10,7 @@ function BookCard({ book }: BookCardProps) {
   return (
     <Link to={`/book/${book.id}`} className="book-card">
       <div className="book-card-cover">
-        <img src={`/covers/cover-${(book.id).toString().padStart(2,'0')}.jpg`} alt={`${book.title} 표지`} loading="lazy" />
+        <img src={`${book.cover}`} alt={`표지 준비중입니다.`} loading="lazy" />
         {/* <iframe src={[
           "https://dcinside.com",
           "https://ilbe.com",
